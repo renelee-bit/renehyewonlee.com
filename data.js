@@ -50,7 +50,7 @@ const D = [
 {type:"talk",d:"2026-09-30",f:"speaker",t_en:"AI-based Content Production",t_ko:"AI 기반 콘텐츠 제작",r_en:"Speaker",r_ko:"발표",m_en:"Jeonbuk Content Forum 2026",m_ko:"전북콘텐츠포럼 2026",c:"KR"},
 {type:"talk",d:"2026-09-15",f:"lecture",t_en:"Graduate School of Media & Communication",t_ko:"영상·커뮤니케이션대학원",r_en:"Guest Lecture",r_ko:"특강",m_en:"Hongik University",m_ko:"홍익대학교",c:"KR"},
 {type:"talk",d:"2026-08-15",f:"speaker",t_en:"XREAL XR Conference",t_ko:"XREAL XR 컨퍼런스",r_en:"Speaker",r_ko:"연사",m_en:"Seoul Business Agency",m_ko:"서울산업진흥원",c:"KR"},
-{type:"talk",d:"2026-06-09",f:"moderator",t_en:"Skin of the Machine",t_ko:"Skin of the Machine",r_en:"Moderator",r_ko:"모더레이터",m_en:"Screening & artist talk, Goethe-Institut Korea",m_ko:"스크리닝·아티스트 토크, 주한독일문화원",c:"KR"},
+{type:"talk",d:"2026-06-09",sel:1,f:"moderator",t_en:"Skin of the Machine",t_ko:"Skin of the Machine",r_en:"Moderator",r_ko:"모더레이터",m_en:"Screening & artist talk, Goethe-Institut Korea",m_ko:"스크리닝·아티스트 토크, 주한독일문화원",c:"KR"},
 {type:"talk",d:"2026-05-20",f:"lecture",t_en:"Palace Immersive Goong",t_ko:"이머시브 궁",r_en:"Guest Lecture",r_ko:"특강",m_en:"Dept. of Digital Heritage, Korea National University of Cultural Heritage",m_ko:"한국전통문화대학교 디지털헤리티지학과",c:"KR"},
 {type:"talk",d:"2026-04-29",f:"lecture",t_en:"Art Business Challenge 10",t_ko:"아트비즈니스 챌린지 10기",r_en:"Guest Lecture",r_ko:"특강",m_en:"Korea Arts Management Service",m_ko:"예술경영지원센터",c:"KR"},
 {type:"talk",d:"2026-04",sel:1,f:"moderator",t_en:"K-Immersive",t_ko:"K-Immersive",r_en:"Moderator",r_ko:"모더레이터",m_en:"NewImages Festival, Paris",m_ko:"뉴이미지 페스티벌, 파리",c:"FR"},
